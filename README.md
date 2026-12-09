@@ -6,6 +6,8 @@ listings link to ([privacy](privacy.html), [community rules](community.html), [s
 
 There is no app code, and there are no releases, here.
 
+[![cYoren/asciipaper MCP server](https://glama.ai/mcp/servers/cYoren/asciipaper/badges/score.svg)](https://glama.ai/mcp/servers/cYoren/asciipaper)
+
 | You want | Go to |
 |---|---|
 | the app (Android, Chrome, Firefox live; Mac and Windows coming) | [cyoren.github.io/asciipaper](https://cyoren.github.io/asciipaper/) |
