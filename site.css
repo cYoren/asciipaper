@@ -1,0 +1,72 @@
+:root {
+  --bg: #060707; --ink: #e9efe9; --dim: #9aa5a0; --line: #ffffff1f;
+  --glass: #060707b8; --accent: #e8b900; --card: #ffffff06;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 "JetBrains Mono", ui-monospace, monospace; }
+a { color: inherit; }
+a:hover { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+img { max-width: 100%; height: auto; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+.site-header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; max-width: 1080px; margin: 0 auto; padding: 18px 16px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .02em; text-decoration: none; }
+.brand img { width: 28px; height: 28px; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-left: auto; font-size: 14px; color: var(--dim); }
+.site-nav a { text-decoration: none; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); }
+
+.crumbs { padding: 18px 0 0; font-size: 13px; color: var(--dim); }
+.crumbs a { text-decoration: none; }
+.crumbs a:hover { color: var(--ink); }
+.page-hero { padding: 26px 0 34px; max-width: 780px; }
+.page-hero h1 { font-size: clamp(28px, 5vw, 48px); line-height: 1.08; margin: 0 0 14px; letter-spacing: -.02em; }
+.lede { color: var(--dim); margin: 0 0 22px; font-size: clamp(15px, 1.8vw, 18px); }
+.cta { display: flex; flex-wrap: wrap; gap: 10px; }
+.button { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 10px; font-weight: 700; font-size: 15px;
+          text-decoration: none; border: 1px solid var(--line); background: #ffffff10; }
+.button.primary { background: var(--accent); color: #111; border-color: transparent; }
+.button.primary:hover { color: #111; filter: brightness(1.1); }
+.button:hover { filter: brightness(1.12); }
+
+section { margin-bottom: 56px; }
+h2 { font-size: clamp(22px, 3vw, 30px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -.01em; }
+h3 { font-size: 17px; margin: 0 0 8px; line-height: 1.25; }
+p { margin: 0 0 14px; }
+.dim { color: var(--dim); }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.card { padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.card p:last-child { margin-bottom: 0; }
+.card p { color: var(--dim); font-size: 14px; }
+.faq { display: grid; gap: 10px; max-width: 800px; }
+details { border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; background: var(--card); }
+summary { cursor: pointer; font-weight: 700; }
+summary::marker { color: var(--accent); }
+details p { margin: 10px 0 0; color: var(--dim); }
+pre { background: #ffffff0a; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; overflow-x: auto; font-size: 14px; line-height: 1.55; }
+code { font-family: inherit; }
+p code, li code { background: #ffffff10; padding: 1px 5px; border-radius: 5px; }
+ul, ol { padding-left: 22px; margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+.alt-list { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); padding: 0; list-style: none; }
+.alt-list li { margin: 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); font-size: 14px; }
+.alt-list li b { display: block; margin-bottom: 2px; }
+.alt-list a { text-decoration: none; }
+.alt-list a:hover b { color: var(--accent); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 0 0 16px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--dim); font-weight: 700; }
+.table-wrap { overflow-x: auto; }
+.note { padding: 14px 16px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--card); color: var(--dim); font-size: 14px; }
+
+.site-footer { border-top: 1px solid var(--line); margin-top: 20px; padding: 26px 16px 46px; text-align: center; color: var(--dim); font-size: 13px; }
+.site-footer p { margin: 0; }
+.site-footer a { text-decoration: none; }
+
+@media (max-width: 640px) {
+  .site-nav { margin-left: 0; }
+  .page-hero { padding: 20px 0 28px; }
+  section { margin-bottom: 44px; }
+}

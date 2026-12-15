@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wallpaper Engine for Linux: Wayland live ASCII wallpapers | Asciipaper</title>
+<meta name="description" content="Free wallpaper engine for Linux: live ASCII wallpapers on Wayland with Hyprland, Omarchy, KDE Plasma, Sway and niri, one per monitor, plus your own media.">
+<link rel="canonical" href="https://cyoren.github.io/asciipaper/wallpaper-engine-linux.html">
+<meta name="theme-color" content="#060707">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wallpaper Engine for Linux: live ASCII wallpapers for Wayland">
+<meta property="og:description" content="A free wallpaper engine for Linux. Live ASCII wallpapers on Hyprland, Omarchy, KDE Plasma, Sway and other Wayland desktops.">
+<meta property="og:url" content="https://cyoren.github.io/asciipaper/wallpaper-engine-linux.html">
+<meta property="og:image" content="https://cyoren.github.io/asciipaper/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cyoren.github.io/asciipaper/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","name":"Wallpaper Engine for Linux: live ASCII wallpapers for Wayland","url":"https://cyoren.github.io/asciipaper/wallpaper-engine-linux.html","description":"Asciipaper is a free wallpaper engine for Linux: live ASCII wallpapers on Wayland, one per monitor, with your own photos and videos.","isPartOf":{"@type":"WebSite","name":"Asciipaper","url":"https://cyoren.github.io/asciipaper/"},"about":{"@type":"SoftwareApplication","name":"Asciipaper","alternateName":"ASCII Paper","applicationCategory":"UtilitiesApplication","operatingSystem":"Linux"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Asciipaper","item":"https://cyoren.github.io/asciipaper/"},{"@type":"ListItem","position":2,"name":"Wallpaper Engine for Linux","item":"https://cyoren.github.io/asciipaper/wallpaper-engine-linux.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is there a Wallpaper Engine for Linux?","acceptedAnswer":{"@type":"Answer","text":"Yes. Asciipaper is a free wallpaper engine for Linux desktops. It runs live, interactive ASCII wallpapers on Wayland with layer-shell, behind your desktop icons and on every monitor."}},
+{"@type":"Question","name":"Does Asciipaper work on Hyprland and Omarchy?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hyprland and Omarchy are among the Wayland desktops Asciipaper supports with layer-shell, together with KDE Plasma, Sway, niri, COSMIC, river, Wayfire and labwc."}},
+{"@type":"Question","name":"What about GNOME or X11?","acceptedAnswer":{"@type":"Answer","text":"GNOME and X11 sessions do not offer the layer-shell protocol, so a live wallpaper stays behind the windows. Run asciipaper still to render one frame and set it as the desktop background instead. asciipaper layers prints what your session guarantees."}},
+{"@type":"Question","name":"Is Asciipaper for Linux really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Linux is the free platform, with no store and no account. The Android and Mac App Store editions are paid apps."}},
+{"@type":"Question","name":"Can I use my own photo, GIF or video as a wallpaper?","acceptedAnswer":{"@type":"Answer","text":"Yes. Import a picture, GIF, video or a link to a post on X from the Studio or with asciipaper import. It becomes a live wallpaper drawn in ASCII characters, and you can restyle it, save it, or export a video or GIF."}}
+]}
+]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="28" height="28"> Asciipaper</a>
+  <nav class="site-nav" aria-label="Platforms">
+    <a href="wallpaper-engine-linux.html" aria-current="page">Linux</a>
+    <a href="wallpaper-engine-android.html">Android</a>
+    <a href="wallpaper-engine-macos.html">macOS</a>
+    <a href="wallpaper-engine-windows.html">Windows</a>
+    <a href="wallpaper-engine-browser.html">New tab</a>
+    <a href="open-source-wallpaper-engine.html">Open source</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Asciipaper</a> / Linux</nav>
+
+  <section class="page-hero">
+    <h1>Wallpaper Engine for Linux</h1>
+    <p class="lede">Asciipaper is a free wallpaper engine for Linux desktops. It draws live, interactive ASCII wallpapers on the GPU, runs on Wayland with layer-shell, keeps a separate wallpaper on every monitor, and turns your own photos, GIFs and videos into wallpapers that move.</p>
+    <div class="cta">
+      <a class="button primary" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/v1.6.0/downloads/asciipaper-1.6.0-linux-x86_64.tar.gz">Download for Linux (free)</a>
+      <a class="button" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/PKGBUILD">Arch PKGBUILD</a>
+      <a class="button" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper">GitLab project</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why people use it on Linux</h2>
+    <div class="grid">
+      <div class="card"><h3>Runs as a real wallpaper</h3><p>One layer-shell surface per output, behind your desktop icons and windows. Hyprland, KDE Plasma, Sway, niri, COSMIC, river, Wayfire and labwc are supported. <code>asciipaper layers</code> tells you what your session guarantees.</p></div>
+      <div class="card"><h3>One wallpaper per monitor</h3><p>Pick a different scene or look for each screen in the Studio or from the CLI, and keep a separate wallpaper for the screen saver.</p></div>
+      <div class="card"><h3>Light on the GPU</h3><p>A small native engine written in C draws with OpenGL ES. Wallpapers stop drawing behind fullscreen windows on Hyprland and while the PC is locked, so a calm desktop stays calm.</p></div>
+      <div class="card"><h3>Ricing, without the setup</h3><p>Start from bundled scenes, switch styles in one click (LEGO, pixel art, voxel, CRT, Game Boy, CMYK print, Matrix code and more), then share a look as a short recipe line for your next post.</p></div>
+      <div class="card"><h3>Port anything</h3><p>Drop a picture, GIF, video or link to a post on X into the Studio. Asciipaper measures it, picks a starting look, and turns it into an animated ASCII wallpaper.</p></div>
+      <div class="card"><h3>Your own shaders</h3><p>A wallpaper is one GLSL function or an HTML file. Write it, snapshot it, set it, export it. The renderer behind the app is <a href="open-source-wallpaper-engine.html">open source</a>.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Supported Linux desktops</h2>
+    <ul class="alt-list">
+      <li><b>Hyprland</b>Wayland live wallpaper with layer-shell, one per monitor, pauses behind fullscreen windows.</li>
+      <li><b>Omarchy</b>Follows your Omarchy theme colour when Match my browser is on.</li>
+      <li><b>KDE Plasma</b>Plasma on Wayland with layer-shell.</li>
+      <li><b>Sway, niri, COSMIC, river, Wayfire, labwc</b>Wayland compositors that implement wlr-layer-shell.</li>
+      <li><b>GNOME and X11</b>No layer-shell, so <code>asciipaper still</code> renders one frame and sets it as the desktop background.</li>
+      <li><b>Screen saver</b>Use <code>asciipaper screensaver</code> with hypridle or swayidle. On Omarchy the built-in screen saver and lock stay in charge.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Install on Linux</h2>
+    <h3>From the release tarball</h3>
+    <pre><code>tar xzf asciipaper-1.6.0-linux-x86_64.tar.gz &amp;&amp; sudo cp -r asciipaper-1.6.0/usr/* /usr/
+systemctl --user enable --now asciipaper.service</code></pre>
+    <h3>On Arch Linux, with pacman tracking it</h3>
+    <pre><code>curl -O https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/PKGBUILD
+curl -O https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/asciipaper.install
+makepkg -si</code></pre>
+    <p class="dim">The tarball carries bytecode for Python 3.14; if your <code>python3</code> is another version, the launcher tells you and stops. The PKGBUILD installs the published build on Arch. New releases are posted on the <a href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper">GitLab project</a>.</p>
+    <h3>Try it from a terminal</h3>
+    <pre><code>asciipaper --studio                 # open the Studio
+asciipaper set matrix               # choose and keep a wallpaper
+asciipaper import ~/Videos/rain.mp4 # port a picture, GIF or video
+asciipaper styles                   # list the looks
+asciipaper list                     # everything in your library</code></pre>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details open><summary>Is there a Wallpaper Engine for Linux?</summary><p>Yes. Asciipaper is a free wallpaper engine for Linux desktops. It runs live, interactive ASCII wallpapers on Wayland with layer-shell, behind your desktop icons and on every monitor.</p></details>
+      <details><summary>Does Asciipaper work on Hyprland and Omarchy?</summary><p>Yes. Hyprland and Omarchy are among the Wayland desktops Asciipaper supports with layer-shell, together with KDE Plasma, Sway, niri, COSMIC, river, Wayfire and labwc.</p></details>
+      <details><summary>What about GNOME or X11?</summary><p>GNOME and X11 sessions do not offer the layer-shell protocol, so a live wallpaper stays behind the windows. Run <code>asciipaper still</code> to render one frame and set it as the desktop background instead. <code>asciipaper layers</code> prints what your session guarantees.</p></details>
+      <details><summary>Is Asciipaper for Linux really free?</summary><p>Yes. Linux is the free platform, with no store and no account. The Android and Mac App Store editions are paid apps.</p></details>
+      <details><summary>Can I use my own photo, GIF or video as a wallpaper?</summary><p>Yes. Import a picture, GIF, video or a link to a post on X from the Studio or with <code>asciipaper import</code>. It becomes a live wallpaper drawn in ASCII characters, and you can restyle it, save it, or export a video or GIF.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other platforms</h2>
+    <ul class="alt-list">
+      <li><a href="wallpaper-engine-android.html"><b>Android</b>Live ASCII wallpapers that react to touch, on Google Play.</a></li>
+      <li><a href="wallpaper-engine-macos.html"><b>macOS</b>Live wallpaper engine for Mac, on the Mac App Store.</a></li>
+      <li><a href="wallpaper-engine-windows.html"><b>Windows</b>ASCII wallpaper engine for Windows 10 and 11, in preparation.</a></li>
+      <li><a href="wallpaper-engine-browser.html"><b>Chrome, Edge, Brave and Firefox</b>A live ASCII wallpaper in every new tab.</a></li>
+      <li><a href="wallpaper-engine-alternative.html"><b>Wallpaper Engine alternative</b>How Asciipaper compares for Linux, macOS and Android.</a></li>
+      <li><a href="open-source-wallpaper-engine.html"><b>Developers</b>The open-source engine: GLSL, WebGL, Wayland and agents.</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Asciipaper (formerly ASCII Paper) by cYoren · <a href="./">Home</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="community.html">Community</a> · <a href="https://github.com/cYoren/asciipaper-engine">Open-source engine</a></p>
+</footer>
+</body>
+</html>
