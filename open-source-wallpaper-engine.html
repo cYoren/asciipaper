@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open-source wallpaper engine for Linux, web and AI agents | Asciipaper</title>
+<meta name="description" content="Asciipaper engine is an MIT-licensed wallpaper engine in C and WebGL. Turn one GLSL function into a live Wayland wallpaper, page background, video, GIF or still.">
+<link rel="canonical" href="https://cyoren.github.io/asciipaper/open-source-wallpaper-engine.html">
+<meta name="theme-color" content="#060707">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Open-source wallpaper engine for Linux, the web and AI agents">
+<meta property="og:description" content="One GLSL function becomes a live Wayland wallpaper, a page background, a video, a GIF or a still. MIT licensed, in C and WebGL.">
+<meta property="og:url" content="https://cyoren.github.io/asciipaper/open-source-wallpaper-engine.html">
+<meta property="og:image" content="https://cyoren.github.io/asciipaper/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cyoren.github.io/asciipaper/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","name":"Open-source wallpaper engine for Linux, the web and AI agents","url":"https://cyoren.github.io/asciipaper/open-source-wallpaper-engine.html","description":"Asciipaper engine is an MIT-licensed wallpaper engine: a C Wayland renderer and a WebGL runtime that turn one GLSL function into animated ASCII art.","isPartOf":{"@type":"WebSite","name":"Asciipaper","url":"https://cyoren.github.io/asciipaper/"},"about":{"@type":"SoftwareSourceCode","name":"Asciipaper engine","codeRepository":"https://github.com/cYoren/asciipaper-engine","programmingLanguage":["C","GLSL","JavaScript"],"license":"https://opensource.org/licenses/MIT","applicationCategory":"Wallpaper engine"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Asciipaper","item":"https://cyoren.github.io/asciipaper/"},{"@type":"ListItem","position":2,"name":"Open-source engine","item":"https://cyoren.github.io/asciipaper/open-source-wallpaper-engine.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is the Asciipaper engine really open source?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Asciipaper engine is MIT licensed on GitHub at cYoren/asciipaper-engine. The name, logo and store listings are not part of the license, so a fork ships under its own name."}},
+{"@type":"Question","name":"What can I build with the engine?","acceptedAnswer":{"@type":"Answer","text":"A live wallpaper on Wayland Linux desktops, a background inside a web page with WebGL, a looping video or GIF, a still at any resolution, or a ported picture, GIF, video or text turned into ASCII."}},
+{"@type":"Question","name":"Can AI agents use it?","acceptedAnswer":{"@type":"Answer","text":"Yes. The engine is built to be driven by an agent: write a JSON spec and a GLSL function, render a deterministic snapshot with --seconds, look at the frame, change something and export when it is right. No server, account or network is needed to render. The Asciipaper app adds an MCP server so a client such as Claude can write wallpapers, see each attempt and set the one you like."}},
+{"@type":"Question","name":"Do the native and web renderers produce the same result?","acceptedAnswer":{"@type":"Answer","text":"Yes. The C engine and the WebGL 1 runtime run the same shaders and specs. Generated files are checked so the two sides do not drift apart."}},
+{"@type":"Question","name":"Which platforms does the engine run on?","acceptedAnswer":{"@type":"Answer","text":"The native renderer runs on Linux Wayland desktops with layer-shell. The WebGL runtime runs in any modern browser and also powers the Asciipaper apps for Windows, macOS and Android."}}
+]}
+]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="28" height="28"> Asciipaper</a>
+  <nav class="site-nav" aria-label="Platforms">
+    <a href="wallpaper-engine-linux.html">Linux</a>
+    <a href="wallpaper-engine-android.html">Android</a>
+    <a href="wallpaper-engine-macos.html">macOS</a>
+    <a href="wallpaper-engine-windows.html">Windows</a>
+    <a href="wallpaper-engine-browser.html">New tab</a>
+    <a href="open-source-wallpaper-engine.html" aria-current="page">Open source</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Asciipaper</a> / Open-source engine</nav>
+
+  <section class="page-hero">
+    <h1>The open-source wallpaper engine</h1>
+    <p class="lede">Asciipaper engine is a small GPU renderer that turns one GLSL function into animated ASCII art and gives it back to you as a live Wayland wallpaper on Linux, a background inside a web page, a looping video, a GIF or a still. It is written in C and WebGL, MIT licensed, and built to be driven by an agent or by hand.</p>
+    <div class="cta">
+      <a class="button primary" href="https://github.com/cYoren/asciipaper-engine">View on GitHub</a>
+      <a class="button" href="https://github.com/cYoren/asciipaper-engine/blob/main/llms.txt">llms.txt for agents</a>
+      <a class="button" href="wallpaper-engine-linux.html">Linux app (free)</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>One shader, every output</h2>
+    <pre><code>git clone https://github.com/cYoren/asciipaper-engine &amp;&amp; cd asciipaper-engine &amp;&amp; make
+./native/asciipaper-engine plasma                 # live on every Wayland output
+./native/asciipaper-engine --spec wallpapers/specs/plasma.json --lib wallpapers/lib \
+    --snapshot plasma.png --size 3840x2160 --seconds 4</code></pre>
+    <div class="grid">
+      <div class="card"><h3>Linux live wallpaper</h3><p>A native C renderer with OpenGL ES and Wayland layer-shell. One surface per output, behind your windows, with pointer input and PNG or video export.</p></div>
+      <div class="card"><h3>Web page background</h3><p>A WebGL 1 runtime with the same shaders and specs. Give it a canvas and a GLSL function, or load a JSON spec with <code>asciipaper.load()</code>.</p></div>
+      <div class="card"><h3>Video, GIF and stills</h3><p>Record raw frames to ffmpeg for a video or GIF, or render a still at up to 8K for a wallpaper, poster or frame to share.</p></div>
+      <div class="card"><h3>Port any media</h3><p>Turn a picture, GIF, video or a line of text into a JSON spec plus media with the included tools. Imported frames use the same styles and look catalog.</p></div>
+      <div class="card"><h3>Deterministic renders</h3><p><code>--seconds N</code> simulates exactly N seconds and <code>--pointer X,Y</code> simulates the pointer, so the same spec gives the same frame every time.</p></div>
+      <div class="card"><h3>No hidden state</h3><p>A wallpaper is one JSON spec and one shader. Glyphs, cell size, colours, dither, palette, effects and interaction are all declared in the file.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Where the engine runs</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Platform</th><th>Renderer</th><th>What you get</th></tr></thead>
+        <tbody>
+          <tr><td>Linux (Wayland)</td><td>Native C, OpenGL ES, layer-shell</td><td>Live wallpapers on Hyprland, Omarchy, KDE Plasma, Sway, niri, COSMIC, river, Wayfire and labwc</td></tr>
+          <tr><td>Web and embeds</td><td>WebGL 1 runtime</td><td>Page backgrounds, the live demos on this site, and browser exports</td></tr>
+          <tr><td>Windows</td><td>WebGL runtime in WebView2</td><td>Powers the Asciipaper Windows app (in preparation for the Microsoft Store)</td></tr>
+          <tr><td>macOS</td><td>WebGL runtime in WKWebView</td><td>Powers the Asciipaper Mac app on the Mac App Store</td></tr>
+          <tr><td>Android</td><td>WebGL runtime in a WebView live wallpaper</td><td>Powers Asciipaper on Google Play</td></tr>
+          <tr><td>Agents</td><td>CLI and snapshot loop</td><td>Write, render, look, iterate and export without a server or account</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="dim">The Asciipaper apps vendor this repository at a pinned commit, byte for byte. Anything the engine renders, the app renders the same way from the same JSON spec and the same <code>asciipaper:v1:</code> look code.</p>
+  </section>
+
+  <section>
+    <h2>For AI agents and developers</h2>
+    <ol>
+      <li>Write a JSON spec and a shader with <code>vec4 cell(vec2 uv)</code> returning colour and a 0..1 brightness level.</li>
+      <li>Render a deterministic frame with <code>--snapshot frame.png --seconds N</code> and look at it.</li>
+      <li>Change the shader or the look (<code>charset</code>, <code>cell</code>, <code>palette</code>, <code>dither</code>, <code>shape</code>, <code>effects</code>, <code>interaction</code>), then render again.</li>
+      <li>Export a still, a clip, or hand the JSON to the web runtime with <code>asciipaper.ascii()</code> or <code>asciipaper.load()</code>.</li>
+    </ol>
+    <p>The repository ships <a href="https://github.com/cYoren/asciipaper-engine/blob/main/llms.txt">llms.txt</a> with the full quick start, the uniform list and the layout. The Asciipaper desktop app also includes an MCP server (<code>asciipaper mcp</code>), so an MCP client such as Claude can list wallpapers, write a shader, get a snapshot back and set the one you like.</p>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details open><summary>Is the Asciipaper engine really open source?</summary><p>Yes. The Asciipaper engine is MIT licensed on GitHub at <a href="https://github.com/cYoren/asciipaper-engine">cYoren/asciipaper-engine</a>. The name, logo and store listings are not part of the license, so a fork ships under its own name.</p></details>
+      <details><summary>What can I build with the engine?</summary><p>A live wallpaper on Wayland Linux desktops, a background inside a web page with WebGL, a looping video or GIF, a still at any resolution, or a ported picture, GIF, video or text turned into ASCII.</p></details>
+      <details><summary>Can AI agents use it?</summary><p>Yes. The engine is built to be driven by an agent: write a JSON spec and a GLSL function, render a deterministic snapshot with <code>--seconds</code>, look at the frame, change something and export when it is right. No server, account or network is needed to render. The Asciipaper app adds an MCP server so a client such as Claude can write wallpapers, see each attempt and set the one you like.</p></details>
+      <details><summary>Do the native and web renderers produce the same result?</summary><p>Yes. The C engine and the WebGL 1 runtime run the same shaders and specs. Generated files are checked so the two sides do not drift apart.</p></details>
+      <details><summary>Which platforms does the engine run on?</summary><p>The native renderer runs on Linux Wayland desktops with layer-shell. The WebGL runtime runs in any modern browser and also powers the Asciipaper apps for Windows, macOS and Android.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Platforms</h2>
+    <ul class="alt-list">
+      <li><a href="wallpaper-engine-linux.html"><b>Linux</b>The free Asciipaper app, built on this engine.</a></li>
+      <li><a href="wallpaper-engine-android.html"><b>Android</b>Live ASCII wallpapers on Google Play.</a></li>
+      <li><a href="wallpaper-engine-macos.html"><b>macOS</b>Live wallpaper engine for Mac.</a></li>
+      <li><a href="wallpaper-engine-windows.html"><b>Windows</b>ASCII wallpaper engine for Windows 10 and 11.</a></li>
+      <li><a href="wallpaper-engine-browser.html"><b>Chrome, Edge, Brave and Firefox</b>A live ASCII wallpaper in every new tab.</a></li>
+      <li><a href="wallpaper-engine-alternative.html"><b>Wallpaper Engine alternative</b>How Asciipaper compares across platforms.</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Asciipaper (formerly ASCII Paper) by cYoren · <a href="./">Home</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="community.html">Community</a> · <a href="https://github.com/cYoren/asciipaper-engine">Open-source engine</a></p>
+</footer>
+</body>
+</html>

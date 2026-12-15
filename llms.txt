@@ -1,0 +1,43 @@
+# Asciipaper
+
+> Asciipaper (formerly ASCII Paper) is a wallpaper engine drawn in ASCII characters: live, interactive wallpapers for Linux, macOS, Windows, Android and browser new tabs. The renderer is open source (MIT) at cYoren/asciipaper-engine.
+
+Key facts:
+- Product name: Asciipaper (formerly ASCII Paper). Category: wallpaper engine / live wallpaper app.
+- Platforms: Linux (Wayland: Hyprland, Omarchy, KDE Plasma, Sway, niri, COSMIC, river, Wayfire, labwc; GNOME and X11 via a still frame), macOS 14 and later, Android 8 and up, Windows 10 and 11 (app in preparation for the Microsoft Store), and new-tab extensions for Chrome, Edge, Brave and Firefox.
+- Pricing: the Linux app and the browser new-tab extensions are free. The Android app on Google Play and the Mac app on the Mac App Store are paid apps.
+- Engine: MIT licensed. A native C renderer (OpenGL ES, Wayland layer-shell) and a WebGL 1 runtime run the same GLSL shaders and JSON specs. The apps vendor it byte for byte.
+- Features: one-click ASCII styles (LEGO, pixel art, voxel, CRT, Game Boy, CMYK print, Matrix code and more), custom palettes and character sets, stacked effects, pointer and touch interaction, imported photos, GIFs, videos and X posts, text wallpapers, portable projects, one-line look recipes and Community looks.
+
+## Pages
+- [Home](https://cyoren.github.io/asciipaper/): overview and live wallpaper demo you can try in a browser.
+- [Wallpaper Engine for Linux](https://cyoren.github.io/asciipaper/wallpaper-engine-linux.html): free Wayland live wallpapers, supported desktops, install commands.
+- [Wallpaper Engine for Android](https://cyoren.github.io/asciipaper/wallpaper-engine-android.html): touch-reactive live wallpapers on Google Play.
+- [Wallpaper Engine for Mac](https://cyoren.github.io/asciipaper/wallpaper-engine-macos.html): live ASCII wallpapers for macOS 14+ on the Mac App Store.
+- [Wallpaper Engine for Windows](https://cyoren.github.io/asciipaper/wallpaper-engine-windows.html): status of the Windows 10 and 11 app, plus what works on Windows today.
+- [New-tab extension](https://cyoren.github.io/asciipaper/wallpaper-engine-browser.html): animated ASCII new tab for Chrome, Edge, Brave and Firefox.
+- [Wallpaper Engine alternative](https://cyoren.github.io/asciipaper/wallpaper-engine-alternative.html): platform comparison for Linux, macOS, Android and Windows.
+- [Open-source engine](https://cyoren.github.io/asciipaper/open-source-wallpaper-engine.html): the MIT renderer for developers and AI agents.
+- [Support](https://cyoren.github.io/asciipaper/support.html), [Privacy](https://cyoren.github.io/asciipaper/privacy.html), [Community rules](https://cyoren.github.io/asciipaper/community.html).
+
+## Stores and downloads
+- Google Play (Android): https://play.google.com/store/apps/details?id=io.github.cyoren.asciipaper
+- Mac App Store (macOS): https://apps.apple.com/app/id6823427019
+- Chrome Web Store (Chrome, Edge, Brave): https://chromewebstore.google.com/detail/gncbcfifebakifjkjijlklaelbecofgp
+- Firefox Add-ons: https://addons.mozilla.org/firefox/addon/ascii-paper-animated-new-tab/
+- Linux 1.6.0 (free tarball): https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/v1.6.0/downloads/asciipaper-1.6.0-linux-x86_64.tar.gz
+- Arch PKGBUILD: https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/PKGBUILD
+
+## Open-source engine
+- GitHub: https://github.com/cYoren/asciipaper-engine
+- Agent quick start: https://github.com/cYoren/asciipaper-engine/blob/main/llms.txt
+- Native Linux renderer: C, OpenGL ES, Wayland layer-shell, one surface per output.
+- Web runtime: WebGL 1, runs the same shaders and specs in any modern browser and in the Windows, macOS and Android apps.
+- Outputs: live wallpaper, page background, video, GIF, still up to 8K, imported media and text wallpapers.
+
+## Common questions
+- Is there a Wallpaper Engine for Linux? Yes. Asciipaper is a free wallpaper engine for Linux desktops, live on Wayland with layer-shell (Hyprland, Omarchy, KDE Plasma, Sway, niri, COSMIC, river, Wayfire, labwc).
+- Is there a Wallpaper Engine for Mac? Wallpaper Engine is made for Windows. Asciipaper is a live wallpaper engine for macOS 14+ on the Mac App Store.
+- Is there a Wallpaper Engine alternative for Android? Yes. Asciipaper is a live wallpaper engine for Android on Google Play, with touch-reactive ASCII wallpapers.
+- Can I turn my own photo, GIF or video into an ASCII wallpaper? Yes. Import media in the Studio or with `asciipaper import`.
+- Can AI agents make wallpapers? Yes. The engine is built for a write, snapshot, compare, export loop, and the app includes an MCP server (`asciipaper mcp`).

@@ -3,46 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ASCII Paper: live ASCII wallpapers and an animated new tab</title>
-<meta name="description" content="Live wallpapers made of ASCII characters, for Android, Mac, Windows and your browser's new tab. 60 one-click styles (LEGO, pixel art, CRT, Game Boy, CMYK, Matrix code), turn any picture, GIF or video into a moving wallpaper, and let AI design new ones.">
+<title>Asciipaper: wallpaper engine for Linux, Windows, macOS, Android</title>
+<meta name="description" content="Live ASCII wallpaper engine for Linux, Android, Mac and your browser's new tab. Restyle a scene in one click or use your own photo, GIF or video.">
 <meta name="theme-color" content="#060707">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://cyoren.github.io/asciipaper/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ASCII Paper: live ASCII wallpapers">
-<meta property="og:description" content="60 one-click styles, any picture or video turned into a moving ASCII wallpaper. On Android, Mac, Windows, Chrome and Firefox.">
+<meta property="og:title" content="Asciipaper: the ASCII wallpaper engine for Linux, Windows, macOS and Android">
+<meta property="og:description" content="Live ASCII wallpapers for Linux, Android, Mac and your browser's new tab. One-click styles and your own photos, GIFs and videos.">
 <meta property="og:url" content="https://cyoren.github.io/asciipaper/">
 <meta property="og:image" content="https://cyoren.github.io/asciipaper/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Asciipaper: the ASCII wallpaper engine for Linux, Windows, macOS and Android">
+<meta name="twitter:description" content="Live ASCII wallpapers for Linux, Android, Mac and your browser's new tab.">
 <meta name="twitter:image" content="https://cyoren.github.io/asciipaper/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ASCII Paper",
- "applicationCategory": "DesktopEnhancementApplication", "operatingSystem": "Android, macOS, Windows, Chrome, Firefox",
- "installUrl": "https://play.google.com/store/apps/details?id=io.github.cyoren.asciipaper", "image": "https://cyoren.github.io/asciipaper/og.jpg",
- "description": "Live, interactive ASCII wallpapers with 60 one-click styles. Port any picture, GIF or video."}
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Asciipaper","alternateName":"ASCII Paper","url":"https://cyoren.github.io/asciipaper/"},
+{"@type":"SoftwareApplication","name":"Asciipaper","alternateName":["ASCII Paper","Asciipaper engine"],"applicationCategory":"UtilitiesApplication","applicationSubCategory":"Wallpaper engine","operatingSystem":"Linux, Windows, macOS, Android, Chrome, Edge, Brave, Firefox","description":"Live, interactive ASCII wallpapers with one-click styles. Restyle any scene or port any picture, GIF or video.","url":"https://cyoren.github.io/asciipaper/","image":"https://cyoren.github.io/asciipaper/og.jpg","softwareHelp":"https://cyoren.github.io/asciipaper/support.html","sameAs":["https://github.com/cYoren/asciipaper-engine","https://play.google.com/store/apps/details?id=io.github.cyoren.asciipaper","https://apps.apple.com/app/id6823427019","https://chromewebstore.google.com/detail/gncbcfifebakifjkjijlklaelbecofgp","https://addons.mozilla.org/firefox/addon/ascii-paper-animated-new-tab/"],"offers":[{"@type":"Offer","name":"Linux","price":"0","priceCurrency":"USD","url":"https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/v1.6.0/downloads/asciipaper-1.6.0-linux-x86_64.tar.gz"}],"author":{"@type":"Organization","name":"cYoren","url":"https://github.com/cYoren"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is Asciipaper?","acceptedAnswer":{"@type":"Answer","text":"Asciipaper is a live wallpaper engine drawn in ASCII characters. It runs as a desktop wallpaper on Linux, macOS and Windows, as a live wallpaper on Android, and as an animated new tab in Chrome, Edge, Brave and Firefox."}},
+{"@type":"Question","name":"Is Asciipaper a Wallpaper Engine alternative?","acceptedAnswer":{"@type":"Answer","text":"Wallpaper Engine is built for Windows. Asciipaper is a wallpaper engine for Linux, macOS, Android and the browser, with an open-source renderer and one-click ASCII styles."}},
+{"@type":"Question","name":"Is Asciipaper free?","acceptedAnswer":{"@type":"Answer","text":"The Linux app and the new-tab extensions for Chrome, Edge, Brave and Firefox are free. Asciipaper is a paid app on Google Play and the Mac App Store."}},
+{"@type":"Question","name":"Which platforms does Asciipaper support?","acceptedAnswer":{"@type":"Answer","text":"Linux (Wayland desktops including Hyprland, Omarchy, KDE Plasma, Sway, niri, COSMIC, river, Wayfire and labwc), macOS 14 and later, Android 8 and up, Chrome, Edge, Brave and Firefox. The Windows app is being prepared for the Microsoft Store."}},
+{"@type":"Question","name":"Can I use my own photo, GIF or video?","acceptedAnswer":{"@type":"Answer","text":"Yes. Drop a photo, GIF, video or a link to a post on X into the Studio, or type a word, a name or a quote. Asciipaper turns it into a wallpaper drawn in ASCII characters."}}
+]}
+]}
 </script>
 <style>
-  :root { --bg: #060707; --ink: #e9efe9; --dim: #9aa5a0; --line: #ffffff1f; --glass: #060707b8; --accent: #e8b900; }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 "JetBrains Mono", ui-monospace, monospace; }
-  a { color: inherit; }
   .hero { position: relative; height: 100svh; min-height: 560px; overflow: hidden; }
   .hero iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .panel { position: absolute; left: clamp(16px, 4vw, 56px); top: clamp(16px, 6vh, 64px); max-width: 560px;
            padding: 28px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
            border: 1px solid var(--line); border-radius: 18px; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .02em; }
-  .brand img { width: 28px; height: 28px; }
-  h1 { font-size: clamp(28px, 4.4vw, 50px); line-height: 1.08; margin: 18px 0 12px; letter-spacing: -.02em; }
-  .lede { color: var(--dim); margin: 0 0 22px; }
-  .cta { display: flex; flex-wrap: wrap; gap: 10px; }
-  .button { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 10px; font-weight: 700;
-            text-decoration: none; border: 1px solid var(--line); background: #ffffff10; }
-  .button.primary { background: var(--accent); color: #111; border-color: transparent; }
-  .button:hover { filter: brightness(1.12); }
+  .kicker { margin: 14px 0 0; color: var(--accent); font-size: 13px; font-weight: 700; }
+  .hero h1 { font-size: clamp(27px, 4vw, 44px); line-height: 1.08; margin: 10px 0 12px; letter-spacing: -.02em; }
+  .hero .lede { color: var(--dim); margin: 0 0 20px; font-size: 15px; }
+  .hero .button { font-size: 14px; padding: 9px 13px; }
   .styles { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px clamp(16px, 4vw, 56px) 22px;
             background: linear-gradient(transparent, #000c 45%); }
   .styles p { margin: 0 0 8px; color: var(--dim); font-size: 13px; }
@@ -51,32 +51,29 @@
                   border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; }
   .chips button[aria-pressed="true"] { background: var(--ink); color: #111; }
   main { max-width: 1080px; margin: 0 auto; padding: 72px 16px 40px; }
-  h2 { font-size: clamp(22px, 3vw, 32px); margin: 0 0 14px; letter-spacing: -.01em; }
-  section { margin-bottom: 72px; }
-  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-  .card { padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: #ffffff06; }
-  .card h3 { margin: 0 0 6px; font-size: 16px; }
-  .card p { margin: 0; color: var(--dim); font-size: 14px; }
   img.wide { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
-  pre { background: #ffffff0a; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; overflow-x: auto; font-size: 14px; }
   .platforms .card h3 { font-size: 18px; }
+  .platforms .card h3 a { text-decoration: none; }
   footer { text-align: center; color: var(--dim); font-size: 13px; padding: 30px 16px 50px; }
-  @media (max-width: 640px) { .panel { right: 16px; padding: 20px; } .lede { font-size: 14px; } }
+  @media (max-width: 640px) {
+    .panel { right: 16px; padding: 20px; }
+    .hero .lede { font-size: 13px; }
+  }
 </style>
 </head>
 <body>
 <header class="hero">
-  <iframe id="demo" src="demos/fluid.html" title="A live asciipaper wallpaper: move your pointer over it"></iframe>
+  <iframe id="demo" src="demos/fluid.html" title="A live Asciipaper wallpaper: move your pointer over it"></iframe>
   <div class="panel">
-    <div class="brand"><img src="icon.svg" alt="">ASCII Paper</div>
-    <h1>Your desktop, drawn in characters.</h1>
-    <p class="lede">Live wallpapers that move with your mouse. One click turns them into LEGO, pixel art, CRT glass, Game Boy or Matrix code, and any picture or video you love becomes one too.</p>
+    <div class="brand"><img src="icon.svg" alt="" width="28" height="28"> Asciipaper</div>
+    <p class="kicker">Wallpaper engine for Linux, Windows, macOS, Android and your browser</p>
+    <h1>A wallpaper engine, drawn in characters.</h1>
+    <p class="lede">Asciipaper turns a scene, a photo, a GIF or a video into a live wallpaper made of ASCII characters. It moves with your pointer, rests behind your windows, and takes a new look in one click: LEGO, CRT, pixel art, Game Boy, Matrix code and more.</p>
     <div class="cta">
       <a class="button primary" href="https://play.google.com/store/apps/details?id=io.github.cyoren.asciipaper">Google Play</a>
-      <a class="button" href="https://chromewebstore.google.com/detail/gncbcfifebakifjkjijlklaelbecofgp">Chrome new tab</a>
-      <a class="button" href="https://addons.mozilla.org/firefox/addon/ascii-paper-animated-new-tab/">Firefox new tab</a>
-      <a class="button" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/v1.5.0/downloads/asciipaper-1.5.0-linux-x86_64.tar.gz">Linux, free</a>
-      <a class="button" href="#install">Mac and Windows</a>
+      <a class="button" href="https://apps.apple.com/app/id6823427019">Mac App Store</a>
+      <a class="button" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/v1.6.0/downloads/asciipaper-1.6.0-linux-x86_64.tar.gz">Linux, free</a>
+      <a class="button" href="wallpaper-engine-browser.html">Browser new tab</a>
     </div>
   </div>
   <nav class="styles" aria-label="Try a style">
@@ -87,38 +84,49 @@
 
 <main>
   <section>
-    <h2>60 styles, one click</h2>
-    <p class="lede">Every wallpaper takes any style, then you fine-tune it live: 13 shapes, 21 character sets, 20 retro palettes, dithering, and effects you can stack: CRT curve, scanlines, bloom, RGB split, grain, glitch.</p>
+    <h2>One-click styles</h2>
+    <p class="lede">Every wallpaper takes any style, then you fine-tune it live: shapes, character sets, retro palettes, dithering, and effects you can stack including CRT curve, scanlines, bloom, RGB split, grain and glitch.</p>
     <img class="wide" src="og.jpg" alt="Twelve styles: LEGO, CMYK, Game Boy, CRT, Matrix code, voxel, LED, vaporwave, halftone, PICO-8, glitch and braille" loading="lazy">
   </section>
 
   <section>
     <h2>Make it yours</h2>
     <div class="grid">
-      <div class="card"><h3>Port anything</h3><p>Drop in a photo, a GIF, a video or a link to a post on X. asciipaper measures it and picks a great starting look.</p></div>
+      <div class="card"><h3>Port anything</h3><p>Drop in a photo, a GIF, a video or a link to a post on X. Asciipaper measures it and picks a great starting look.</p></div>
       <div class="card"><h3>Share a look in one line</h3><p>Every look is a short code. Paste a friend's code and you get their exact style. Pictures you save carry their look inside.</p></div>
       <div class="card"><h3>Big text</h3><p>Your name, a word, a quote: drawn in characters, rippling under your pointer, in any style.</p></div>
       <div class="card"><h3>Let AI design one</h3><p>Ask Claude for "a slow teal aurora, CRT style". It writes the wallpaper, looks at each attempt, and sets the one you like.</p></div>
-      <div class="card"><h3>Light on your PC</h3><p>A tiny native engine draws on the GPU at under 1% of a CPU core, and pauses behind fullscreen windows.</p></div>
+      <div class="card"><h3>Light on your battery</h3><p>A tiny native engine draws on the GPU at under 1% of a CPU core. Wallpapers pause when hidden, behind fullscreen windows on Hyprland, and while the PC is locked.</p></div>
       <div class="card"><h3>Write your own</h3><p>A wallpaper is one GLSL function. Save the file and it updates on your desktop as you type.</p></div>
     </div>
   </section>
 
-  <section class="platforms" id="install">
-    <h2>Get it</h2>
+  <section class="platforms" id="platforms">
+    <h2>The wallpaper engine for every platform</h2>
     <div class="grid">
-      <div class="card"><h3>Android</h3><p>A live wallpaper for your phone that ripples under your finger. <a href="https://play.google.com/store/apps/details?id=io.github.cyoren.asciipaper">Get it on Google Play</a>.</p></div>
-      <div class="card"><h3>Linux</h3><p>Free, and the one people ricing their desktops reach for: live ASCII wallpapers on Wayland, a different wallpaper per monitor, a screen saver, and your own pictures, GIFs and shaders. <a href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/v1.5.0/downloads/asciipaper-1.5.0-linux-x86_64.tar.gz">Download for Linux (free)</a>. On Arch, grab the <a href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/PKGBUILD">PKGBUILD</a> and run <b>makepkg -si</b>.</p></div>
-      <div class="card"><h3>Chrome, Brave and Edge</h3><p>Every new tab opens on a moving scene, with a clock and search. <a href="https://chromewebstore.google.com/detail/gncbcfifebakifjkjijlklaelbecofgp">Add it from the Chrome Web Store</a>.</p></div>
-      <div class="card"><h3>Firefox</h3><p>The same animated new tab. <a href="https://addons.mozilla.org/firefox/addon/ascii-paper-animated-new-tab/">Add it from Firefox Add-ons</a>.</p></div>
-      <div class="card"><h3>Mac</h3><p>The full Studio and live desktop wallpaper, with a Safari new tab inside. Coming to the Mac App Store.</p></div>
-      <div class="card"><h3>Windows 10 and 11</h3><p>Lives in the tray and starts with Windows. Coming to the Microsoft Store.</p></div>
-      <div class="card"><h3>Developers</h3><p>The renderer behind it is open source: <a href="https://github.com/cYoren/asciipaper-engine">ASCII Paper engine</a>. Write a scene, snapshot it, embed it in a page.</p></div>
+      <div class="card"><h3><a href="wallpaper-engine-linux.html">Linux</a></h3><p>Free, and the one people ricing their desktops reach for: live ASCII wallpapers on Wayland (Hyprland, Omarchy, KDE Plasma, Sway, niri and more), one wallpaper per monitor, a screen saver, and your own pictures, GIFs and shaders. <a href="wallpaper-engine-linux.html">Linux download and setup</a>.</p></div>
+      <div class="card"><h3><a href="wallpaper-engine-android.html">Android</a></h3><p>A live wallpaper for your phone that ripples under your finger, takes a new style in one tap and can use your own photo, GIF or video. <a href="https://play.google.com/store/apps/details?id=io.github.cyoren.asciipaper">Get it on Google Play</a> or read more <a href="wallpaper-engine-android.html">about Android</a>.</p></div>
+      <div class="card"><h3><a href="wallpaper-engine-macos.html">macOS</a></h3><p>A live wallpaper engine for Mac, with the full Studio, pointer effects, your own media and community looks. <a href="https://apps.apple.com/app/id6823427019">Download on the Mac App Store</a> or read more <a href="wallpaper-engine-macos.html">about macOS</a>.</p></div>
+      <div class="card"><h3><a href="wallpaper-engine-windows.html">Windows 10 and 11</a></h3><p>An ASCII wallpaper engine with a tray icon, every monitor and a normal installer, in preparation for the Microsoft Store. The free new-tab extension and live browser demo work on Windows today. <a href="wallpaper-engine-windows.html">Windows status</a>.</p></div>
+      <div class="card"><h3><a href="wallpaper-engine-browser.html">Chrome, Edge, Brave and Firefox</a></h3><p>Turn every new tab into a moving ASCII scene, with a clock, search, a focus timer and terminal mode. Free in the <a href="https://chromewebstore.google.com/detail/gncbcfifebakifjkjijlklaelbecofgp">Chrome Web Store</a> and on <a href="https://addons.mozilla.org/firefox/addon/ascii-paper-animated-new-tab/">Firefox Add-ons</a>.</p></div>
+      <div class="card"><h3><a href="open-source-wallpaper-engine.html">Developers and AI agents</a></h3><p>The renderer behind it is open source: <a href="https://github.com/cYoren/asciipaper-engine">Asciipaper engine</a>, a C and WebGL wallpaper engine that turns one GLSL function into live wallpapers, page backgrounds, videos and stills.</p></div>
+    </div>
+    <p><a href="wallpaper-engine-alternative.html">Looking for a Wallpaper Engine alternative for Linux, macOS or Android?</a></p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <div class="faq">
+      <details open><summary>What is Asciipaper?</summary><p>Asciipaper is a live wallpaper engine drawn in ASCII characters. It runs as a desktop wallpaper on Linux, macOS and Windows, as a live wallpaper on Android, and as an animated new tab in Chrome, Edge, Brave and Firefox.</p></details>
+      <details><summary>Is Asciipaper a Wallpaper Engine alternative?</summary><p>Wallpaper Engine is built for Windows. Asciipaper is a wallpaper engine for Linux, macOS, Android and the browser, with an open-source renderer and one-click ASCII styles. See the <a href="wallpaper-engine-alternative.html">platform comparison</a>.</p></details>
+      <details><summary>Is Asciipaper free?</summary><p>The Linux app and the new-tab extensions for Chrome, Edge, Brave and Firefox are free. Asciipaper is a paid app on Google Play and the Mac App Store.</p></details>
+      <details><summary>Which platforms does Asciipaper support?</summary><p>Linux (Wayland desktops including Hyprland, Omarchy, KDE Plasma, Sway, niri, COSMIC, river, Wayfire and labwc), macOS 14 and later, Android 8 and up, Chrome, Edge, Brave and Firefox. The Windows app is being prepared for the Microsoft Store.</p></details>
+      <details><summary>Can I use my own photo, GIF or video?</summary><p>Yes. Drop a photo, GIF, video or a link to a post on X into the Studio, or type a word, a name or a quote. Asciipaper turns it into a wallpaper drawn in ASCII characters.</p></details>
     </div>
   </section>
 </main>
 
-<footer>ASCII Paper by cYoren · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="community.html">Community</a> · <a href="https://github.com/cYoren/asciipaper-engine">Open-source engine</a></footer>
+<footer>Asciipaper (formerly ASCII Paper) by cYoren · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="community.html">Community</a> · <a href="https://github.com/cYoren/asciipaper-engine">Open-source engine</a></footer>
 
 <script>
   const STYLES = [['fluid', 'Fluid'], ['lego', 'LEGO'], ['amber', 'Amber CRT'], ['gameboy', 'Game Boy'], ['cmyk', 'CMYK print'],
