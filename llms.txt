@@ -18,7 +18,7 @@ Key facts:
 - [New-tab extension](https://cyoren.github.io/asciipaper/wallpaper-engine-browser.html): animated ASCII new tab for Chrome, Edge, Brave and Firefox.
 - [Wallpaper Engine alternative](https://cyoren.github.io/asciipaper/wallpaper-engine-alternative.html): platform comparison for Linux, macOS, Android and Windows.
 - [Open-source engine](https://cyoren.github.io/asciipaper/open-source-wallpaper-engine.html): the MIT renderer for developers and AI agents.
-- [Support](https://cyoren.github.io/asciipaper/support.html), [Privacy](https://cyoren.github.io/asciipaper/privacy.html), [Community rules](https://cyoren.github.io/asciipaper/community.html).
+- [Support](https://cyoren.github.io/asciipaper/support.html), [Privacy](https://cyoren.github.io/asciipaper/privacy.html), [Community rules](https://cyoren.github.io/asciipaper/community.html), [DMCA](https://cyoren.github.io/asciipaper/dmca.html).
 
 ## Stores and downloads
 - Google Play (Android): https://play.google.com/store/apps/details?id=io.github.cyoren.asciipaper
