@@ -25,7 +25,7 @@ Key facts:
 - Mac App Store (macOS): https://apps.apple.com/app/id6823427019
 - Chrome Web Store (Chrome, Edge, Brave): https://chromewebstore.google.com/detail/gncbcfifebakifjkjijlklaelbecofgp
 - Firefox Add-ons: https://addons.mozilla.org/firefox/addon/ascii-paper-animated-new-tab/
-- Linux 1.6.0 (free tarball): https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/v1.6.0/downloads/asciipaper-1.6.0-linux-x86_64.tar.gz
+- Linux (free tarball, always the newest version): https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/permalink/latest/downloads/asciipaper-linux-x86_64.tar.gz
 - Arch PKGBUILD: https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/PKGBUILD
 
 ## Open-source engine
