@@ -51,7 +51,7 @@
     <h1>Wallpaper Engine for Linux</h1>
     <p class="lede">Asciipaper is a free wallpaper engine for Linux desktops. It draws live, interactive ASCII wallpapers on the GPU, runs on Wayland with layer-shell, keeps a separate wallpaper on every monitor, and turns your own photos, GIFs and videos into wallpapers that move.</p>
     <div class="cta">
-      <a class="button primary" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/v1.6.0/downloads/asciipaper-1.6.0-linux-x86_64.tar.gz">Download for Linux (free)</a>
+      <a class="button primary" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/permalink/latest/downloads/asciipaper-linux-x86_64.tar.gz">Download for Linux (free)</a>
       <a class="button" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/PKGBUILD">Arch PKGBUILD</a>
       <a class="button" href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper">GitLab project</a>
     </div>
@@ -83,14 +83,17 @@
 
   <section>
     <h2>Install on Linux</h2>
-    <h3>From the release tarball</h3>
-    <pre><code>tar xzf asciipaper-1.6.0-linux-x86_64.tar.gz &amp;&amp; sudo cp -r asciipaper-1.6.0/usr/* /usr/
+    <h3>On Debian 13, Ubuntu 25.04 and newer</h3>
+    <pre><code>curl -LO https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/releases/permalink/latest/downloads/asciipaper_amd64.deb
+sudo apt install ./asciipaper_amd64.deb</code></pre>
+    <h3>From the release tarball, on any other distribution</h3>
+    <pre><code>tar xzf asciipaper-*linux-x86_64.tar.gz &amp;&amp; sudo cp -r asciipaper-*/usr/* /usr/
 systemctl --user enable --now asciipaper.service</code></pre>
     <h3>On Arch Linux, with pacman tracking it</h3>
     <pre><code>curl -O https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/PKGBUILD
 curl -O https://gitlab.com/gustavo.cesar.marcelino4/asciipaper/-/raw/main/asciipaper.install
 makepkg -si</code></pre>
-    <p class="dim">The tarball carries bytecode for Python 3.14; if your <code>python3</code> is another version, the launcher tells you and stops. The PKGBUILD installs the published build on Arch. New releases are posted on the <a href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper">GitLab project</a>.</p>
+    <p class="dim">Asciipaper looks for a new version once a day and installs it when you ask, in its window or with <code>asciipaper update</code>. The files are compiled for current Python versions; if yours is not one of them, the app says so when it starts. All downloads are on the <a href="https://gitlab.com/gustavo.cesar.marcelino4/asciipaper">GitLab project</a>.</p>
     <h3>Try it from a terminal</h3>
     <pre><code>asciipaper --studio                 # open the Studio
 asciipaper set matrix               # choose and keep a wallpaper
